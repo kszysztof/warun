@@ -1,50 +1,86 @@
 <!doctype html>
-<html lang="en">
+<html lang="pl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Warun</title>
+  <meta name="theme-color" content="#fc4c02">
+  <title>Warun — test połączenia ze Strava</title>
   <style>
     :root {
       color-scheme: dark;
-      font-family: system-ui, -apple-system, BlinkelessMacSystemFont, "Segoe UI", sans-serif;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #101114;
+      color: #f7f7f8;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       min-height: 100vh;
       margin: 0;
       display: grid;
       place-items: center;
-      background: linear-gradient(135deg, #111827, #1e293b);
-      color: #f8fafc;
+      padding: 24px;
+      background: radial-gradient(ellipse at 50% 0%, #382014 0, #181719 45%, #101114 80%);
     }
 
     main {
-      width: min(90%, 720px);
-      text-align: center;
+      width: min(100%, 560px);
+      padding: clamp(28px, 7vw, 56px);
+      border: 1px solid #ffffff1a;
+      border-radius: 24px;
+      background: #1b1b1fed;
+      box-shadow: 0 24px 80px #0007;
     }
 
-    h1 {
-      margin: 0 0 0.5rem;
-      font-size: clamp(3rem, 12vw, 7rem);
-      letter-spacing: -0.06em;
+    .eyebrow {
+      margin: 0 0 12px;
+      color: #ff7445;
+      font-size: .78rem;
+      font-weight: 750;
+      letter-spacing: .14em;
+      text-transform: uppercase;
     }
 
-    p {
-      margin: 0;
-      color: #cbd5e1;
-      font-size: clamp(1rem, 3vw, 1.25rem);
+    h1 { margin: 0; font-size: clamp(2.6rem, 11vw, 4.5rem); letter-spacing: -.07em; }
+    .intro { margin: 10px 0 28px; color: #c4c2c0; line-height: 1.65; }
+
+    .connect {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 50px;
+      padding: 0 22px;
+      border-radius: 999px;
+      background: #fc4c02;
+      color: white;
+      font-weight: 750;
+      text-decoration: none;
+      transition: background .15s ease, transform .15s ease;
     }
+
+    .connect:hover { background: #e64400; transform: translateY(-1px); }
+    .connect:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+
+    .note {
+      margin: 24px 0 0;
+      padding-top: 20px;
+      border-top: 1px solid #ffffff1a;
+      color: #a5a3a2;
+      font-size: .9rem;
+      line-height: 1.6;
+    }
+
+    code { color: #f2c0a9; }
   </style>
 </head>
 <body>
   <main>
-    <h1>Warun</h1>
-    <p>Welcome to your new website.</p>
+    <p class="eyebrow">Warun · aplikacja testowa</p>
+    <h1>Strava API</h1>
+    <p class="intro">Połącz konto Strava, aby sprawdzić autoryzację i pobrać podstawowe dane profilu z API.</p>
+    <a class="connect" href="/auth/strava">Połącz ze Strava</a>
+    <p class="note">Aplikacja poprosi o dostęp tylko do odczytu. Sekret API pozostaje na serwerze i nie jest udostępniany w przeglądarce.</p>
   </main>
 </body>
 </html>

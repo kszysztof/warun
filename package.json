@@ -1,0 +1,12 @@
+{
+  "name": "warun-strava-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimalna aplikacja testowa połączenia ze Strava API",
+  "scripts": {
+    "start": "node --env-file=.env server.js"
+  },
+  "engines": {
+    "node": ">=20.6"
+  }
+}

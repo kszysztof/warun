@@ -31,12 +31,12 @@ function resultPage({ success, title, message, details = '' }) {
   const color = success ? '#72e0a1' : '#ff9878';
   return `<!doctype html>
 <html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${escapeHtml(title)} — Warun</title><style>
+<title>${escapeHtml(title)}</title><style>
 :root{color-scheme:dark;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#101114;color:#f7f7f8}
 *{box-sizing:border-box}body{min-height:100vh;margin:0;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 50% 0%,#382014 0,#181719 45%,#101114 80%)}
 main{width:min(100%,560px);padding:clamp(28px,7vw,56px);border:1px solid #ffffff1a;border-radius:24px;background:#1b1b1fed;box-shadow:0 24px 80px #0007}
 p{color:#c4c2c0;line-height:1.65}h1{margin:0;color:${color};font-size:clamp(2rem,8vw,3rem);letter-spacing:-.05em}.details{margin-top:24px;padding:16px;border-radius:12px;background:#ffffff0b;line-height:1.8}a{display:inline-block;margin-top:24px;color:#ff7445;font-weight:700}
-</style></head><body><main><p>Warun · test Strava API</p><h1>${escapeHtml(title)}</h1><p>${escapeHtml(message)}</p>${details ? `<div class="details">${details}</div>` : ''}<a href="/">Wróć do strony głównej</a></main></body></html>`;
+</style></head><body><main><p>Test Strava API</p><h1>${escapeHtml(title)}</h1><p>${escapeHtml(message)}</p>${details ? `<div class="details">${details}</div>` : ''}<a href="/">Wróć do strony głównej</a></main></body></html>`;
 }
 
 async function handleCallback(url, response) {
